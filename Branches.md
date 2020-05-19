@@ -1,4 +1,4 @@
-_This repository follows the git-flow workflow._
+_This repository follows the git-flow workflow mostly._
 
 ## Master
 
@@ -18,8 +18,8 @@ Bugfix branches contain dedicated bugfixes in development.
 
 ## Hotfix
 
-Hotfix branches contain dedicated bugfixes in development.
+There are no hotfix branches.
 
 ## Release
 
-There are not release branches.
+There are no release branches.
